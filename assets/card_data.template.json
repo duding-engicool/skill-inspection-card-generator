@@ -1,0 +1,68 @@
+{
+  "_说明": "检验卡数据源样例（仅示范字段结构）。本工具是通用工具：公司名称、产品型号、产品名称、图号、文件编号、签署人、受控声明、检验方案一律不预置任何公司的内容，全部由用户填写；这里用 *** 或留空占位，留空字段在 .xlsx 里输出 [待补]。交付前请另存为 card_data.json 再改内容。",
+  "meta": {
+    "mode": "single",
+    "product_model": "***-***",
+    "product_name": "***产品名称***",
+    "company": "",
+    "doc_no": "",
+    "cover_doc_no": "",
+    "version": "A",
+    "date": "",
+    "controlled_notice": "",
+    "page_total": 1
+  },
+  "sign": {
+    "design": "",
+    "review": "",
+    "standard": "",
+    "countersign": "",
+    "approve": ""
+  },
+  "catalog": [],
+  "parts": [
+    {
+      "seq": 1,
+      "name": "示例零件（请改成零件名称）",
+      "dwg_no": "",
+      "doc_no": "",
+      "file_no": "",
+      "process": "采购",
+      "workshop": "来料",
+      "importance": "",
+      "page_total": 1,
+      "plan": "",
+      "sketch": {
+        "image": "",
+        "caption": ""
+      },
+      "items": [
+        {
+          "item": "外观",
+          "means": "目测",
+          "requirements": [
+            "1.表面光洁，无裂纹、毛刺、锈蚀、变形、缺损等影响性能的缺陷；"
+          ],
+          "operation": "40w白色或自然色的白炽灯、LED灯下检测，距离产品0.3-0.4m直视"
+        },
+        {
+          "item": "尺寸",
+          "means": "投影仪",
+          "requirements": [
+            {"no": "①", "text": "φ20±0.1", "means": "投影仪"},
+            {"no": "②", "text": "12.5±0.1", "means": "投影仪"}
+          ],
+          "operation": "经过定期校验合格有粘贴绿色标识，无损坏，日常校准合格"
+        },
+        {
+          "item": "螺纹",
+          "means": "通止规",
+          "requirements": [
+            "M4-6g 通规通、止规止"
+          ],
+          "operation": "经过定期校验合格有粘贴绿色标识，无损坏，日常校准合格"
+        }
+      ]
+    }
+  ]
+}
